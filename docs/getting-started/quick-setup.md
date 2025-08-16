@@ -32,8 +32,8 @@ Before starting, ensure you have:
 
 ```bash
 # Clone the repository
-git clone https://github.com/hellocory/clickmongrel.git
-cd clickmongrel
+git clone https://github.com/buildappolis/clickmongrel-mcp.git
+cd clickmongrel-mcp
 
 # Install dependencies
 pnpm install
@@ -75,12 +75,12 @@ Add ClickMongrel to Claude Code:
 ```bash
 claude mcp add clickmongrel \
   --env CLICKUP_API_KEY=pk_your_api_key_here \
-  -- node /full/path/to/clickmongrel/dist/index.js
+  -- node /full/path/to/clickmongrel-mcp/dist/index.js
 ```
 
 Replace:
 - `pk_your_api_key_here` with your actual ClickUp API key
-- `/full/path/to/clickmongrel` with the absolute path to the cloned repository
+- `/full/path/to/clickmongrel-mcp` with the absolute path to the cloned repository
 
 ## Step 5: Verify Installation
 
@@ -130,4 +130,4 @@ Then check your ClickUp workspace - the tasks should appear automatically!
 
 ---
 
-Need help? [Open an issue](https://github.com/hellocory/clickmongrel/issues) on GitHub!
+Need help? [Open an issue](https://github.com/buildappolis/clickmongrel-mcp/issues) on GitHub!

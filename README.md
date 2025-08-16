@@ -1,12 +1,28 @@
-# ClickMongrel - ClickUp MCP Server for Claude
+# ClickMongrel - ClickUp MCP Server for Claude Code
 
-[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://hellocory.github.io/clickmongrel/)
+[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://buildappolis.github.io/clickmongrel-mcp/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-Compatible-purple)](https://modelcontextprotocol.io)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Required-red)](https://claude.ai/code)
 
-A Model Context Protocol (MCP) server that seamlessly integrates Claude's TodoWrite with ClickUp, providing automatic task synchronization, commit tracking, time management, and comprehensive project tracking.
+**⚠️ IMPORTANT: This MCP server is specifically optimized for Claude Code and requires it to function. It will NOT work with standard Claude or other AI assistants.**
 
-📚 **[View Full Documentation](https://hellocory.github.io/clickmongrel/)**
+A Model Context Protocol (MCP) server that seamlessly integrates Claude Code's TodoWrite with ClickUp, providing automatic task synchronization, commit tracking, time management, and comprehensive project tracking.
+
+📚 **[View Full Documentation](https://buildappolis.github.io/clickmongrel-mcp/)**
+
+## 📋 Prerequisites
+
+**This MCP server REQUIRES:**
+- ✅ **Claude Code** (Desktop App) - [Download here](https://claude.ai/code)
+- ✅ Node.js 18+
+- ✅ ClickUp account with API access
+- ✅ pnpm package manager
+
+**Will NOT work with:**
+- ❌ Standard Claude (web interface)
+- ❌ Claude API
+- ❌ Other AI assistants
 
 ## 🚀 Features
 

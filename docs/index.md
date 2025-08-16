@@ -8,10 +8,15 @@ layout: default
 
 # Welcome to ClickMongrel
 
-> Seamless ClickUp integration for Claude AI - Automatically sync tasks, track time, and manage projects without leaving your development environment.
+<div style="background: #fee2e2; border: 2px solid #dc2626; padding: 1rem; border-radius: 8px; margin: 1rem 0;">
+  <strong>⚠️ REQUIRES CLAUDE CODE</strong><br>
+  This MCP server is specifically optimized for Claude Code and will NOT work without it.
+</div>
+
+> Seamless ClickUp integration for Claude Code - Automatically sync tasks, track time, and manage projects without leaving your development environment.
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="https://github.com/hellocory/clickmongrel" style="display: inline-block; padding: 12px 24px; background: #667eea; color: white; text-decoration: none; border-radius: 6px; margin: 0 8px;">View on GitHub</a>
+  <a href="https://github.com/buildappolis/clickmongrel-mcp" style="display: inline-block; padding: 12px 24px; background: #667eea; color: white; text-decoration: none; border-radius: 6px; margin: 0 8px;">View on GitHub</a>
   <a href="#quick-start" style="display: inline-block; padding: 12px 24px; background: #764ba2; color: white; text-decoration: none; border-radius: 6px; margin: 0 8px;">Get Started</a>
 </div>
 
@@ -59,8 +64,8 @@ Get up and running in just 3 simple steps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/hellocory/clickmongrel.git
-cd clickmongrel
+git clone https://github.com/buildappolis/clickmongrel-mcp.git
+cd clickmongrel-mcp
 
 # Install dependencies and build
 pnpm install && pnpm run build
@@ -170,11 +175,11 @@ generate_report({
 
 ## 🤝 Contributing
 
-We welcome contributions! Please check our [Contributing Guide](https://github.com/hellocory/clickmongrel/blob/main/CONTRIBUTING.md) for details.
+We welcome contributions! Please check our [Contributing Guide](https://github.com/buildappolis/clickmongrel-mcp/blob/main/CONTRIBUTING.md) for details.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/hellocory/clickmongrel/blob/main/LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/buildappolis/clickmongrel-mcp/blob/main/LICENSE) file for details.
 
 ---
 
@@ -182,16 +187,16 @@ This project is licensed under the MIT License - see the [LICENSE](https://githu
   <h3>Ready to supercharge your workflow?</h3>
   <p style="color: #666; margin: 1rem 0;">Join developers using ClickMongrel to streamline their development process</p>
   <div style="margin: 1.5rem 0;">
-    <a href="https://github.com/hellocory/clickmongrel" style="display: inline-block; padding: 12px 24px; background: #24292e; color: white; text-decoration: none; border-radius: 6px; margin: 0 8px;">GitHub</a>
-    <a href="https://github.com/hellocory/clickmongrel/issues" style="display: inline-block; padding: 12px 24px; background: #dc3545; color: white; text-decoration: none; border-radius: 6px; margin: 0 8px;">Report Issue</a>
-    <a href="https://github.com/hellocory/clickmongrel/discussions" style="display: inline-block; padding: 12px 24px; background: #28a745; color: white; text-decoration: none; border-radius: 6px; margin: 0 8px;">Discussions</a>
+    <a href="https://github.com/buildappolis/clickmongrel-mcp" style="display: inline-block; padding: 12px 24px; background: #24292e; color: white; text-decoration: none; border-radius: 6px; margin: 0 8px;">GitHub</a>
+    <a href="https://github.com/buildappolis/clickmongrel-mcp/issues" style="display: inline-block; padding: 12px 24px; background: #dc3545; color: white; text-decoration: none; border-radius: 6px; margin: 0 8px;">Report Issue</a>
+    <a href="https://github.com/buildappolis/clickmongrel-mcp/discussions" style="display: inline-block; padding: 12px 24px; background: #28a745; color: white; text-decoration: none; border-radius: 6px; margin: 0 8px;">Discussions</a>
   </div>
 </div>
 
 <div style="text-align: center; color: #999; font-size: 0.9rem; margin-top: 3rem;">
   <p>Made with ❤️ by the ClickMongrel team</p>
   <p>
-    <a href="https://github.com/hellocory/clickmongrel" style="color: #999;">GitHub</a> • 
+    <a href="https://github.com/buildappolis/clickmongrel-mcp" style="color: #999;">GitHub</a> • 
     <a href="https://www.npmjs.com/package/@clickmongrel/mcp-server" style="color: #999;">NPM</a> • 
     <a href="https://clickup.com/api" style="color: #999;">ClickUp API</a> • 
     <a href="https://modelcontextprotocol.io" style="color: #999;">MCP Docs</a>

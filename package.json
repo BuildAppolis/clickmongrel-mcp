@@ -1,7 +1,7 @@
 {
   "name": "@clickmongrel/mcp-server",
   "version": "1.0.0",
-  "description": "ClickUp MCP Server for Claude - Seamless task sync, time tracking, and project management",
+  "description": "ClickUp MCP Server optimized for Claude Code - Requires Claude Code to function. Seamless task sync, time tracking, and project management",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -11,11 +11,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/hellocory/clickmongrel.git"
+    "url": "https://github.com/buildappolis/clickmongrel-mcp.git"
   },
-  "homepage": "https://hellocory.github.io/clickmongrel/",
+  "homepage": "https://buildappolis.github.io/clickmongrel-mcp/",
   "bugs": {
-    "url": "https://github.com/hellocory/clickmongrel/issues"
+    "url": "https://github.com/buildappolis/clickmongrel-mcp/issues"
   },
   "scripts": {
     "build": "tsc",
